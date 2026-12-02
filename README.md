@@ -13,7 +13,7 @@ I'm a **Computer Science** undergraduate at the **Federal University of Santa Ca
 ### 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,go,haskell&perline=10" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,go&perline=10" alt="Languages" />
   <br/>
   <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,latex&perline=10" alt="Tools" />
 </p>
